@@ -1,4 +1,4 @@
-Query | API call
+Example | API query string
 --- | ---
 Look up a clinical finding concept | https://nzhts.digital.health.nz/fhir/CodeSystem/$lookup?system=http://snomed.info/sct&code=404684003
 Look up a procedure concept | https://nzhts.digital.health.nz/fhir/CodeSystem/$lookup?system=http://snomed.info/sct&code=427623005
