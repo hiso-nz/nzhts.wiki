@@ -1,5 +1,6 @@
 Example | API query string
 --- | ---
+asdasd | one < two
 Look up a clinical finding concept | <https://nzhts.digital.health.nz/fhir/CodeSystem/$lookup?system=http://snomed.info/sct&code=404684003>
 Look up a procedure concept | https://nzhts.digital.health.nz/fhir/CodeSystem/$lookup?system=http://snomed.info/sct&code=427623005
 Look up a medicinal product concept to display certain properties | https://nzhts.digital.health.nz/fhir/CodeSystem/$lookup?system=http://snomed.info/sct&code=322236009&property=normalForm&property=sufficientlyDefined
