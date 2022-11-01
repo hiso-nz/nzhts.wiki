@@ -19,17 +19,3 @@ List the emergency department procedure reference set | https://nzhts.digital.he
 List the smoking status reference set | https://nzhts.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct/21000210109?fhir_vs=refset/72741000210106
 List the smoking intervention reference set | https://nzhts.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct/21000210109?fhir_vs=refset/72731000210103
 List the vaping status reference set | https://nzhts.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct/21000210109?fhir_vs=refset/72721000210100
-Footer
-© 2022 GitHub, Inc.
-Footer navigation
-[Terms](https://docs.github.com/en/github/site-policy/github-terms-of-service)
-[Privacy](https://docs.github.com/en/github/site-policy/github-privacy-statement)
-[Security](https://github.com/security)
-[Status](https://www.githubstatus.com/)
-[Docs](https://docs.github.com/)
-[Contact GitHub](https://support.github.com/?tags=dotcom-footer)
-[Pricing](https://github.com/pricing)
-[API](https://docs.github.com/)
-[Training](https://services.github.com/)
-[Blog](https://github.blog/)
-[About](https://github.com/about)
