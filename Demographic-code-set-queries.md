@@ -1,4 +1,4 @@
-one | two | three
+Example | API query string
 --- | --- | ---
 Look up a gender code | https://nzhts.digital.health.nz/fhir/CodeSystem/$lookup?system=http://hl7.org/fhir/administrative-gender&code=female
 Validate a gender code | https://nzhts.digital.health.nz/fhir/CodeSystem/$validate-code?url=http://hl7.org/fhir/administrative-gender&code=male
