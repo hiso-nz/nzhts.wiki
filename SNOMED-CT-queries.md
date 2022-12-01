@@ -8,6 +8,7 @@ Check if one concept is subsumed by another | `https://nzhts.digital.health.nz/f
 Expand an intensionally defined value set using expression constraint language (ECL) | `https://nzhts.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct?fhir_vs=ecl/<<27624003&count=20`
 Medicinal products containing caffeine | `https://snomednz.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct?fhir_vs=ecl/< 763158003|Medicinal product (product)|:<<127489000|Has active ingredient (attribute)| = << 255641001 |Caffeine (substance)|`
 Expand an intensionally defined value set using the is-a relationship | `https://snomednz.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct?fhir_vs=isa/27624003&count=20&json=true`
+ONE | `https://snomednz.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct?fhir_vs=ecl/%3C%20763158003%20|Medicinal%20product%20(product)|%20:%20%3C%3C%20127489000%20|Has%20active%20ingredient%20(attribute)|%20=%20%3C%3C%20255641001%20|Caffeine%20(substance)|`
 Filter an ECL value set on a clinical term | `https://nzhts.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct?fhir_vs=ecl/<< 763158003&filter=aspirin`
 Validate a code against an implicit value set, also checking the display term | `https://nzhts.digital.health.nz/fhir/ValueSet/$validate-code?url=http://snomed.info/sct?fhir_vs=ecl/<< 34014006&code=840539006&display=COVID-19`
 List all SNOMED concepts mapped to ICD-O | `https://nzhts.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct?fhir_vs=ecl/^446608001&count=20`
