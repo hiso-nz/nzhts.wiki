@@ -18,3 +18,4 @@ List the emergency department procedure reference set | `https://snomednz.digita
 List the smoking status reference set | `https://snomednz.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct/21000210109?fhir_vs=refset/72741000210106&json=true`
 List the smoking intervention reference set | `https://snomednz.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct/21000210109?fhir_vs=refset/72731000210103`
 List the vaping status reference set | `https://snomednz.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct/21000210109?fhir_vs=refset/72721000210100&json=true`
+List substances and products | https://snomednz.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct?fhir_vs=ecl/%3C%20105590001%20|Substance%20(substance)|%20or%20%3C%20373873005%20|Pharmaceutical%20/%20biologic%20product%20(product)|&count=20`
