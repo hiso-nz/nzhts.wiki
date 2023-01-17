@@ -1,4 +1,4 @@
-To query SNOMED CT content via the NZHTS API you'll first need to be assigned OAuth2 client credentials for access - email [standards@health.govt.nz](mailto:standards@health.govt.nz)
+To query SNOMED CT content via the NZHTS API you'll first need to be assigned OAuth2 client credentials for access - email [standards@health.govt.nz](mailto:standards@health.govt.nz). The queries can then be run in a tool like Postman
 
 Example | API query string
 :--- | :---
