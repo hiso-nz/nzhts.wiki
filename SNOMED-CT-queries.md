@@ -1,3 +1,5 @@
+To query SNOMED CT content via the NZHTS API you'll first need to be assigned OAuth2 client credentials for access - email [standards@health.govt.nz](email:standards@health.govt.nz)
+
 Example | API query string
 :--- | :---
 Look up a clinical finding concept | `https://nzhts.digital.health.nz/fhir/CodeSystem/$lookup?system=http://snomed.info/sct&code=404684003`
