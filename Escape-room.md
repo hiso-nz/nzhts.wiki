@@ -1,1 +1,0 @@
-![](https://pbs.twimg.com/card_img/1596612933349433344/675NRvKB?format=jpg&name=medium)
