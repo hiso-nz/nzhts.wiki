@@ -1,3 +1,5 @@
+Example | API query string
+:--- | :---
 Medicinal products containing caffeine | `https://snomednz.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct?fhir_vs=ecl/< 763158003 \|Medicinal product (product)\|:<<127489000\|Has active ingredient (attribute)\| = << 255641001 \|Caffeine (substance)\|`
 Expand an intensionally defined value set using the is-a relationship | `https://snomednz.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct?fhir_vs=isa/27624003&count=20&json=true`
 Filter an ECL value set on a clinical term | `https://snomednz.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct?fhir_vs=ecl/<< 763158003&filter=aspirin`
