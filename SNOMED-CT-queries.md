@@ -8,6 +8,10 @@ Look up a medicinal product, including some properties | `https://nzhts.digital.
 Check if one concept subsumes another | `https://nzhts.digital.health.nz/fhir/CodeSystem/$subsumes?system=http://snomed.info/sct&codeA=50043002&codeB=195967001`
 Check if one concept is subsumed by another | `https://nzhts.digital.health.nz/fhir/CodeSystem/$subsumes?system=http://snomed.info/sct&codeA=195967001&codeB=50043002`
 Expand an intensionally defined value set | `https://nzhts.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct?fhir_vs=ecl/<<27624003&count=20`
+Clinical findings with a finding site of humerus | `https://nzhts.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct?fhir_vs=ecl/< 404684003 : 363698007 = 85050009`
+Clinical findings with a finding site of pulmonary valve structure | `https://nzhts.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct?fhir_vs=ecl/< 404684003 : 363698007 = 39057004`
+Heart diseases involving acute inflammation of the cardiac chamber | `https://nzhts.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct?fhir_vs=ecl/<< 56265001 : 363698007 = << 91744000 AND 116676008 = << 4532008`
+Clinical findings involving stenosis of the pulmonary valve | `https://nzhts.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct?fhir_vs=ecl/< 404684003 : 363698007 = << 39057004 AND 116676008 = << 415582006`
 List medicinal products containing caffeine | `https://snomednz.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct?fhir_vs=ecl/< 763158003 \|Medicinal product (product)\|:<<127489000\|Has active ingredient (attribute)\| = << 255641001 \|Caffeine (substance)\|`
 Expand an intensionally defined value set using the is-a relationship | `https://snomednz.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct?fhir_vs=isa/27624003&count=20&json=true`
 Filter an ECL value set on a clinical term | `https://nzhts.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct?fhir_vs=ecl/<< 763158003&filter=aspirin`
