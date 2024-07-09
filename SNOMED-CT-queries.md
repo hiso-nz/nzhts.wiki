@@ -13,7 +13,7 @@ Clinical findings with a finding site of pulmonary valve structure | `https://nz
 Heart diseases involving acute inflammation of the cardiac chamber | `https://nzhts.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct?fhir_vs=ecl/<< 56265001 : 363698007 = << 91744000 AND 116676008 = << 4532008`
 Clinical findings involving stenosis of the pulmonary valve | `https://nzhts.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct?fhir_vs=ecl/< 404684003 : 363698007 = << 39057004 AND 116676008 = << 415582006`
 List medicinal products containing caffeine | `https://nzhts.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct?fhir_vs=ecl/< 763158003 :<<127489000 = << 255641001`
-Expand an intensionally defined value set using the is-a relationship | `https://mzhts.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct?fhir_vs=isa/27624003&count=20&json=true`
+Expand an intensionally defined value set using the is-a relationship | `https://mzhts.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct?fhir_vs=isa/27624003&count=20&_format=json`
 Filter an ECL value set on a clinical term | `https://nzhts.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct?fhir_vs=ecl/<< 763158003&filter=aspirin`
 Validate a code against an implicit value set, also checking the display term | `https://nzhts.digital.health.nz/fhir/ValueSet/$validate-code?url=http://snomed.info/sct?fhir_vs=ecl/<<34014006&coding=http://snomed.info/sct%7C840539006&display=COVID-19`
 List all SNOMED concepts mapped to ICD-O | `https://nzhts.digital.health.nz/fhir/ValueSet/$expand?url=http://snomed.info/sct?fhir_vs=ecl/^446608001&count=20`
